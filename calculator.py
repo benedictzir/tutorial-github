@@ -2,8 +2,8 @@
 
 
 def sapa_pengguna():
-    print("=== Kalkulator Sederhana DDP1 ===")
-    print("Selamat datang di program latihan Git!")
+    print("=== Kalkulator DDP1 v2 (Fitur Baru) ===")
+    print("Halo! Ini versi dari branch fitur-konflik.")
 
 
 def tambah(a, b):
